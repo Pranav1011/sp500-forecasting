@@ -2,13 +2,13 @@
   "horizon": 5,
   "test_start": "2023-08-21",
   "test_end": "2026-11-05",
-  "total_return": -0.05761791209064504,
+  "total_return": -0.06538055165540957,
   "benchmark_return": 13.676306497189596,
-  "sharpe_ratio": 0.02756552835192036,
-  "sortino_ratio": 0.043902668281865294,
-  "max_drawdown": -0.8553770363882071,
-  "volatility": 0.30779700123564224,
-  "win_rate": 0.4713467048710602,
-  "num_trades": 699,
-  "directional_accuracy": 0.4795539033457249
+  "sharpe_ratio": 0.012759597620068038,
+  "sortino_ratio": 0.017551038406703877,
+  "max_drawdown": -0.8414752586379005,
+  "volatility": 0.29925157884544484,
+  "win_rate": 0.47633136094674555,
+  "num_trades": 677,
+  "directional_accuracy": 0.4857496902106567
 }
