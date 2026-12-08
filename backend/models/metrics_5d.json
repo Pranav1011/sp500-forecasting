@@ -1,18 +1,18 @@
 {
   "xgboost": {
-    "mae": 0.017438915712216917,
-    "directional_accuracy": 0.45535714285714285
+    "mae": 0.01711432575584033,
+    "directional_accuracy": 0.46726190476190477
   },
   "rf": {
-    "mae": 0.01733871937775323,
-    "directional_accuracy": 0.4226190476190476
+    "mae": 0.017311419875470618,
+    "directional_accuracy": 0.42410714285714285
   },
   "ridge": {
-    "mae": 0.0185952884044872,
-    "directional_accuracy": 0.4568452380952381
+    "mae": 0.018655354381331764,
+    "directional_accuracy": 0.45982142857142855
   },
   "ensemble": {
-    "mae": 0.016745108217109943,
+    "mae": 0.016585504784547667,
     "directional_accuracy": 0.41964285714285715
   }
 }
